@@ -12,12 +12,14 @@
         }
 
         body {
-            background: #1b2a41 url('assets/home_bg.png') center 40% / cover no-repeat;
-            background-attachment: scroll;
+            background: #f8f1e4;
         }
 
+        /* The section is as tall as the image (16:9), so the whole picture scrolls into view */
         .home-stage {
-            min-height: calc(100vh - 70px);
+            position: relative;
+            min-height: max(56.25vw, 600px);
+            background: url('assets/home_bg.png') center top / cover no-repeat;
             display: flex;
             align-items: flex-start;
             padding: 40px 6%;
@@ -88,7 +90,7 @@
         .btn-row a:hover { opacity: 0.92; }
 
         @media (max-width: 700px) {
-            .home-stage { justify-content: center; padding: 24px 16px; }
+            .home-stage { padding: 24px 16px; }
             .home-card { padding: 26px 22px; }
             .home-card h2 { font-size: 30px; }
         }
