@@ -108,7 +108,6 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 
             <div class="row">
                 <label class="remember"><input type="checkbox" name="remember"> Remember me</label>
-                <a href="forgot.php">Forgot your password?</a>
             </div>
 
             <button type="submit" class="btn-primary navy">Log In</button>
