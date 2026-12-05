@@ -12,7 +12,7 @@
         }
 
         body {
-            background: #1b2a41 url('assets/home_bg.png') center bottom / cover no-repeat;
+            background: #1b2a41 url('assets/home_bg.png') center 40% / cover no-repeat;
             background-attachment: scroll;
         }
 
