@@ -58,10 +58,10 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         Library Book Log
     </div>
     <nav class="nav-links">
-        <a href="#">Home</a>
-        <a href="#">My Books</a>
-        <a href="#">Reading Log</a>
-        <a href="#">About</a>
+        <a href="home.php">Home</a>
+        <a href="student_dashboard.php">My Books</a>
+        <a href="student_dashboard.php">Reading Log</a>
+        <a href="about.php">About</a>
         <a href="login.php" class="btn-outline">Log In</a>
         <a href="signup.php" class="btn-gold active">Sign Up</a>
     </nav>
